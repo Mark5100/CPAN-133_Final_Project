@@ -1,7 +1,7 @@
 # Final Project
 
-Topic: Student grade calculator
-By: Mark Onyshchenko, and Darren Nathanael
+- Topic: Student grade calculator
+- By: Mark Onyshchenko, and Darren Nathanael
 
 ---
 
