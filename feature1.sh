@@ -9,6 +9,7 @@ fi
 touch $datafile
 . ./feature2.sh
 . ./markCalc.sh
+. ./markOut.sh
 pause()
 {
    echo -n "Press Enter to continue: "
@@ -31,7 +32,7 @@ do
       [Aa]) add_grades; pause ;;
       [Vv]) less $datafile ;;
       [Cc]) calculate; pause ;;
-      [Rr]) echo "Mark's output goes here"; pause ;;
+      [Rr]) display; pause ;;
       [Qq]) loop=n ;;
       *) echo "Invalid choice"; pause ;;
    esac
