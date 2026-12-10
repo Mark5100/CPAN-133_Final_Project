@@ -8,6 +8,7 @@ else
 fi
 touch $datafile
 . ./feature2.sh
+. ./markCalc.sh
 pause()
 {
    echo -n "Press Enter to continue: "
@@ -29,7 +30,7 @@ do
    case $choice in
       [Aa]) add_grades; pause ;;
       [Vv]) less $datafile ;;
-      [Cc]) echo "Mark's calculations go here"; pause ;;
+      [Cc]) calculate; pause ;;
       [Rr]) echo "Mark's output goes here"; pause ;;
       [Qq]) loop=n ;;
       *) echo "Invalid choice"; pause ;;
